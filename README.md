@@ -53,7 +53,7 @@ Wir wünschen Ihnen viel Erfolg beim Beantworten der Fragen!
 <br> <br>
 <center>
 
-![Tapezierarbeitsplatz](assets/images/tapete_eimer.jpg "[_Quelle: Pixabay, Vilkasss_](https://pixabay.com/illustrations/ai-generated-teeth-dental-miniature-9431605/)")<!-- style="width: 500px" -->
+![Eine Tapetenrolle liegt neben einem blauen Eimer mit Kleisterbürste auf einem Arbeitstisch.](assets/images/tapete_eimer.jpg "Tapetenrolle, Kleistereimer und Bürste zum Tapezieren. Bild von [martaposemuckel via Pixabay](https://pixabay.com/de/photos/tapete-tapezieren-kleister-143587/), Pixabay Content License, veröffentlicht am 8. Juli 2013.")<!-- style="width: 500px" -->
 
 </center>
 
@@ -89,7 +89,7 @@ Bringen Sie den Arbeitsablauf zur Verarbeitung von Untertapeten in eine richtige
 <br>
 
 
-![Maler](assets/images/maler_gray.jpg "[_Quelle: Pixabay, jbooba_](https://pixabay.com/photos/man-painter-painting-worker-brush-7469738/)")<!-- style="width: 350px" -->
+![Schwarz-Weiß-Foto eines Malers auf einer Leiter, der mit einer Farbrolle eine Wand streicht.](assets/images/maler_gray.jpg "Maler beim Streichen einer Wand mit Farbrolle und Farbeimer. Bild von [jbooba via Pixabay](https://pixabay.com/photos/man-painter-painting-worker-brush-7469738/), Pixabay Content License, veröffentlicht am 23. September 2022.")<!-- style="width: 350px" -->
 
 </div>
 </section>
@@ -184,5 +184,5 @@ Ordnen Sie die angegebenen Werkzeuge und Materialien richtig zu.\
 
 
 <center>
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 </center>
